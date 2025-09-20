@@ -1,0 +1,103 @@
+{
+  "patients": [
+    {
+      "id": "1",
+      "name": "Rohan Sharma",
+      "age": 28,
+      "gender": "Male",
+      "phone": "9876543210",
+      "bedNumber": "702",
+      "diagnosis": "Chest Pain",
+      "notes": "",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Anita Desai",
+      "age": 34,
+      "gender": "Female",
+      "phone": "9123456789",
+      "bedNumber": "202",
+      "diagnosis": "Fever",
+      "notes": "",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T00:00:00.000Z"
+    },
+    {
+      "id": "b316",
+      "name": "ASD",
+      "age": "1",
+      "gender": "Female",
+      "phone": "1",
+      "bedNumber": "1",
+      "diagnosis": "1",
+      "notes": "1",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T11:43:53.984Z"
+    },
+    {
+      "id": "6a81",
+      "name": "Asmit chavan",
+      "age": "20",
+      "gender": "Male",
+      "phone": "80808080880",
+      "bedNumber": "706",
+      "diagnosis": "surgery",
+      "notes": "needs blood A+",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T11:45:39.880Z"
+    },
+    {
+      "id": "68dd",
+      "name": "Hai",
+      "age": "12",
+      "gender": "Female",
+      "phone": "135",
+      "bedNumber": "135",
+      "diagnosis": "Hai",
+      "notes": "",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T12:23:19.990Z"
+    },
+    {
+      "id": "7ba0",
+      "name": "Sh",
+      "age": "6",
+      "gender": "Male",
+      "phone": "567",
+      "bedNumber": "12",
+      "diagnosis": "Ch",
+      "notes": "Gh",
+      "reportData": null,
+      "reportName": null,
+      "createdAt": "2025-09-20T12:31:54.143Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Sahil",
+      "specialization": "Cardiologist",
+      "phone": "9876543210",
+      "email": "sahil@example.com",
+      "experience": "8 Years",
+      "availability": "Mon–Fri"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Atharva",
+      "specialization": "Dermatologist",
+      "phone": "9123456780",
+      "email": "atharva@example.com",
+      "experience": "5 Years",
+      "availability": "Tue–Sat"
+    }
+  ],
+  "appointments": []
+}
